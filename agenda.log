@@ -1,0 +1,821 @@
+3::FINE::agenda.LogConfig::configurar::Sat Dec 05 16:50:26 GMT-03:00 2026::Logging configurado
+3::FINER::agenda.Banco::conectar::Sat Dec 05 16:50:26 GMT-03:00 2026::Abrindo conexão JDBC
+3::FINE::agenda.Banco::inicializar::Sat Dec 05 16:50:27 GMT-03:00 2026::Tabela compromisso criada
+35::FINE::agenda.TelaAgenda::<init>::Sat Dec 05 16:50:27 GMT-03:00 2026::Tela inicializada
+35::FINER::agenda.Banco::conectar::Sat Dec 05 16:50:27 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 16:50:27 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 16:50:27 GMT-03:00 2026::Consulta concluída: 0 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 16:50:27 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 16:50:27 GMT-03:00 2026::JTable atualizada
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:41 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:41 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:42 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:42 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:42 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:42 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:42 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:42 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:42 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:43 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:43 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:44 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:49 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:49 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:51 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:51 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:52 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:53 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:53 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:55 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:55 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:55 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:56 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:57 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:57 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:57 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:57 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:58 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:50:59 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:00 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:00 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:01 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:01 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:01 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:02 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:02 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:02 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:02 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:02 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:04 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:04 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:05 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:05 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:06 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:06 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:07 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:07 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:07 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:07 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:08 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:08 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:08 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:09 GMT-03:00 2026::Edição do campo Telefone
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:09 GMT-03:00 2026::Edição do campo Telefone
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:10 GMT-03:00 2026::Edição do campo Telefone
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:11 GMT-03:00 2026::Edição do campo Telefone
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:11 GMT-03:00 2026::Edição do campo Telefone
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:11 GMT-03:00 2026::Edição do campo Telefone
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:11 GMT-03:00 2026::Edição do campo Telefone
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:11 GMT-03:00 2026::Edição do campo Telefone
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:11 GMT-03:00 2026::Edição do campo Telefone
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:12 GMT-03:00 2026::Edição do campo Telefone
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 16:51:12 GMT-03:00 2026::Edição do campo Telefone
+35::FINER::agenda.TelaAgenda::lambda$10::Sat Dec 05 16:51:13 GMT-03:00 2026::Situação selecionada: Concluído
+35::FINER::agenda.TelaAgenda::lambda$10::Sat Dec 05 16:51:14 GMT-03:00 2026::Situação selecionada: Pendente
+35::FINER::agenda.TelaAgenda::lambda$10::Sat Dec 05 16:51:14 GMT-03:00 2026::Situação selecionada: Pendente
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 16:51:17 GMT-03:00 2026::Clique no botão Cadastrar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 16:51:17 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 16:51:17 GMT-03:00 2026::Invocando CadastrarCommand
+35::FINE::agenda.CadastrarCommand::executar::Sat Dec 05 16:51:17 GMT-03:00 2026::Executando comando cadastrar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 16:51:17 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 16:51:17 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::cadastrar::Sat Dec 05 16:51:17 GMT-03:00 2026::Executando INSERT
+35::FINE::agenda.CompromissoDAO::cadastrar::Sat Dec 05 16:51:17 GMT-03:00 2026::Cadastro concluído
+35::FINER::agenda.Banco::conectar::Sat Dec 05 16:51:17 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 16:51:17 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 16:51:17 GMT-03:00 2026::Consulta concluída: 1 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 16:51:17 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 16:51:17 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 16:51:20 GMT-03:00 2026::Clique no botão WhatsApp
+35::WARNING::agenda.TelaAgenda::erro::Sat Dec 05 16:51:20 GMT-03:00 2026::Falha na operação: IllegalArgumentException
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 16:51:22 GMT-03:00 2026::Linha selecionada: código 1
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 16:51:23 GMT-03:00 2026::Clique no botão WhatsApp
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 16:51:23 GMT-03:00 2026::Invocando WhatsAppCommand
+35::FINE::agenda.WhatsAppCommand::executar::Sat Dec 05 16:51:23 GMT-03:00 2026::Executando comando preparar lembrete WhatsApp
+35::FINER::agenda.WhatsAppCommand::montarLink::Sat Dec 05 16:51:23 GMT-03:00 2026::Texto do lembrete codificado na URL
+35::FINE::agenda.WhatsAppCommand::executar::Sat Dec 05 16:51:23 GMT-03:00 2026::Navegador solicitado; envio depende do usuário
+35::FINE::agenda.TelaAgenda::lambda$7::Sat Dec 05 16:51:35 GMT-03:00 2026::Filtro selecionado: Pendentes
+35::FINER::agenda.Banco::conectar::Sat Dec 05 16:51:35 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 16:51:35 GMT-03:00 2026::Executando SELECT com filtro: Pendentes
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 16:51:35 GMT-03:00 2026::Consulta concluída: 1 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 16:51:35 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 16:51:35 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::lambda$7::Sat Dec 05 16:51:36 GMT-03:00 2026::Filtro selecionado: Concluídos
+35::FINER::agenda.Banco::conectar::Sat Dec 05 16:51:36 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 16:51:37 GMT-03:00 2026::Executando SELECT com filtro: Concluídos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 16:51:37 GMT-03:00 2026::Consulta concluída: 0 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 16:51:37 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 16:51:37 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::lambda$7::Sat Dec 05 16:51:38 GMT-03:00 2026::Filtro selecionado: Todos
+35::FINER::agenda.Banco::conectar::Sat Dec 05 16:51:38 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 16:51:38 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 16:51:38 GMT-03:00 2026::Consulta concluída: 1 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 16:51:38 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 16:51:38 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::lambda$7::Sat Dec 05 16:51:39 GMT-03:00 2026::Filtro selecionado: Por data
+35::FINE::agenda.TelaAgenda::lambda$7::Sat Dec 05 16:51:40 GMT-03:00 2026::Filtro selecionado: Todos
+35::FINER::agenda.Banco::conectar::Sat Dec 05 16:51:40 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 16:51:40 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 16:51:40 GMT-03:00 2026::Consulta concluída: 1 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 16:51:40 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 16:51:40 GMT-03:00 2026::JTable atualizada
+3::FINE::agenda.LogConfig::configurar::Sat Dec 05 22:49:02 GMT-03:00 2026::Logging configurado
+3::FINER::agenda.Banco::conectar::Sat Dec 05 22:49:02 GMT-03:00 2026::Abrindo conexão JDBC
+3::FINE::agenda.Banco::inicializar::Sat Dec 05 22:49:02 GMT-03:00 2026::Tabela compromisso já existe
+35::FINE::agenda.TelaAgenda::<init>::Sat Dec 05 22:49:02 GMT-03:00 2026::Tela inicializada
+35::FINER::agenda.Banco::conectar::Sat Dec 05 22:49:02 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 22:49:03 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 22:49:03 GMT-03:00 2026::Consulta concluída: 1 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 22:49:03 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 22:49:03 GMT-03:00 2026::JTable atualizada
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:29 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:29 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:29 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:29 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:30 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:30 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:30 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:31 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:31 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:32 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:32 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:34 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:34 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:34 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:35 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:35 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:35 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:37 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:37 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:38 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:38 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:38 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:39 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:39 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:39 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:39 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:40 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:41 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:41 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:41 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:42 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:42 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:42 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:42 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:42 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:44 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:45 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:46 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:46 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:51 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:51 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:52 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:53 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:53 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:53 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:53 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:54 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:54 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:54 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:54 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:04:57 GMT-03:00 2026::Edição do campo Telefone
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:04:58 GMT-03:00 2026::Clique no botão Cadastrar
+35::WARNING::agenda.TelaAgenda::erro::Sat Dec 05 23:04:58 GMT-03:00 2026::Falha na operação: IllegalArgumentException
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:02 GMT-03:00 2026::Edição do campo Horário
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:05:04 GMT-03:00 2026::Clique no botão Cadastrar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 23:05:04 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:05:04 GMT-03:00 2026::Invocando CadastrarCommand
+35::FINE::agenda.CadastrarCommand::executar::Sat Dec 05 23:05:04 GMT-03:00 2026::Executando comando cadastrar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:05:04 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:05:04 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::cadastrar::Sat Dec 05 23:05:04 GMT-03:00 2026::Executando INSERT
+35::FINE::agenda.CompromissoDAO::cadastrar::Sat Dec 05 23:05:04 GMT-03:00 2026::Cadastro concluído
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:05:04 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:05:04 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:05:04 GMT-03:00 2026::Consulta concluída: 2 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:05:04 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:05:04 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:05:06 GMT-03:00 2026::Linha selecionada: código 2
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:05:18 GMT-03:00 2026::Clique no botão Alterar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 23:05:18 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:05:18 GMT-03:00 2026::Invocando AlterarCommand
+35::FINE::agenda.AlterarCommand::executar::Sat Dec 05 23:05:18 GMT-03:00 2026::Executando comando alterar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:05:18 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:05:18 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::alterar::Sat Dec 05 23:05:18 GMT-03:00 2026::Executando UPDATE do código 2
+35::FINE::agenda.CompromissoDAO::alterar::Sat Dec 05 23:05:18 GMT-03:00 2026::Alteração concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:05:18 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:05:18 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:05:18 GMT-03:00 2026::Consulta concluída: 2 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:05:18 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:05:18 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:05:20 GMT-03:00 2026::Linha selecionada: código 2
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:05:21 GMT-03:00 2026::Clique no botão Alterar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 23:05:21 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:05:21 GMT-03:00 2026::Invocando AlterarCommand
+35::FINE::agenda.AlterarCommand::executar::Sat Dec 05 23:05:21 GMT-03:00 2026::Executando comando alterar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:05:21 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:05:21 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::alterar::Sat Dec 05 23:05:21 GMT-03:00 2026::Executando UPDATE do código 2
+35::FINE::agenda.CompromissoDAO::alterar::Sat Dec 05 23:05:21 GMT-03:00 2026::Alteração concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:05:21 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:05:21 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:05:21 GMT-03:00 2026::Consulta concluída: 2 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:05:21 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:05:21 GMT-03:00 2026::JTable atualizada
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:24 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:24 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:24 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:24 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:24 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:24 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:24 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:24 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:25 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:25 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:26 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:26 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:27 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:27 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:27 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:27 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:27 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:27 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:29 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:29 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:29 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:29 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:30 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:30 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:30 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:32 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:33 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:37 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:38 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:38 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:38 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:39 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:39 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:39 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:39 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:40 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:40 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:40 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:41 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:43 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:44 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:44 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:44 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:45 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:45 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:46 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:46 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:47 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:48 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:48 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:50 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:05:51 GMT-03:00 2026::Edição do campo Telefone
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:05:53 GMT-03:00 2026::Clique no botão Cadastrar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 23:05:53 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:05:53 GMT-03:00 2026::Invocando CadastrarCommand
+35::FINE::agenda.CadastrarCommand::executar::Sat Dec 05 23:05:53 GMT-03:00 2026::Executando comando cadastrar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:05:53 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:05:53 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::cadastrar::Sat Dec 05 23:05:53 GMT-03:00 2026::Executando INSERT
+35::FINE::agenda.CompromissoDAO::cadastrar::Sat Dec 05 23:05:53 GMT-03:00 2026::Cadastro concluído
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:05:53 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:05:53 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:05:53 GMT-03:00 2026::Consulta concluída: 3 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:05:53 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:05:53 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:06:00 GMT-03:00 2026::Linha selecionada: código 3
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:06:01 GMT-03:00 2026::Linha selecionada: código 1
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:06:01 GMT-03:00 2026::Linha selecionada: código 3
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:06:02 GMT-03:00 2026::Clique no botão Alterar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 23:06:02 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:06:02 GMT-03:00 2026::Invocando AlterarCommand
+35::FINE::agenda.AlterarCommand::executar::Sat Dec 05 23:06:02 GMT-03:00 2026::Executando comando alterar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:06:02 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:06:02 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::alterar::Sat Dec 05 23:06:02 GMT-03:00 2026::Executando UPDATE do código 3
+35::FINE::agenda.CompromissoDAO::alterar::Sat Dec 05 23:06:02 GMT-03:00 2026::Alteração concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:06:02 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:06:02 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:06:02 GMT-03:00 2026::Consulta concluída: 3 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:06:02 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:06:02 GMT-03:00 2026::JTable atualizada
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:06 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:14 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:14 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:14 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:14 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:15 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:15 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:15 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:15 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:15 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:16 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:16 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:16 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:16 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:16 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:16 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:17 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:17 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:18 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:19 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:19 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:19 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:19 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:19 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:20 GMT-03:00 2026::Edição do campo Descrição
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:06:22 GMT-03:00 2026::Linha selecionada: código 3
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:06:24 GMT-03:00 2026::Clique no botão Alterar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 23:06:24 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:06:24 GMT-03:00 2026::Invocando AlterarCommand
+35::FINE::agenda.AlterarCommand::executar::Sat Dec 05 23:06:24 GMT-03:00 2026::Executando comando alterar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:06:24 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:06:24 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::alterar::Sat Dec 05 23:06:24 GMT-03:00 2026::Executando UPDATE do código 3
+35::FINE::agenda.CompromissoDAO::alterar::Sat Dec 05 23:06:24 GMT-03:00 2026::Alteração concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:06:24 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:06:24 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:06:24 GMT-03:00 2026::Consulta concluída: 3 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:06:24 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:06:24 GMT-03:00 2026::JTable atualizada
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:32 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:33 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:33 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:33 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:33 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:33 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:34 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:34 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:34 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:35 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:35 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:35 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:35 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:35 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:35 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:36 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:37 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:37 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:37 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:38 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:38 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:38 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:38 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:38 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:38 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:39 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:40 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:40 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:41 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:41 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:41 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:41 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:42 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:42 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:42 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:46 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:46 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:47 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:47 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:48 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:48 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:49 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:50 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:50 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:52 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:53 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:06:54 GMT-03:00 2026::Edição do campo Telefone
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:06:56 GMT-03:00 2026::Clique no botão Alterar
+35::WARNING::agenda.TelaAgenda::erro::Sat Dec 05 23:06:56 GMT-03:00 2026::Falha na operação: IllegalArgumentException
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:06:58 GMT-03:00 2026::Linha selecionada: código 3
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:07:00 GMT-03:00 2026::Clique no botão Alterar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 23:07:00 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:07:00 GMT-03:00 2026::Invocando AlterarCommand
+35::FINE::agenda.AlterarCommand::executar::Sat Dec 05 23:07:00 GMT-03:00 2026::Executando comando alterar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:07:00 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:07:00 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::alterar::Sat Dec 05 23:07:00 GMT-03:00 2026::Executando UPDATE do código 3
+35::FINE::agenda.CompromissoDAO::alterar::Sat Dec 05 23:07:00 GMT-03:00 2026::Alteração concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:07:00 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:07:00 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:07:00 GMT-03:00 2026::Consulta concluída: 3 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:07:00 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:07:00 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:07:28 GMT-03:00 2026::Linha selecionada: código 3
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:07:29 GMT-03:00 2026::Clique no botão Excluir
+35::FINE::agenda.TelaAgenda::excluir::Sat Dec 05 23:07:30 GMT-03:00 2026::Confirmação de exclusão: sim
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:07:30 GMT-03:00 2026::Invocando ExcluirCommand
+35::FINE::agenda.ExcluirCommand::executar::Sat Dec 05 23:07:30 GMT-03:00 2026::Executando comando excluir
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:07:30 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::excluir::Sat Dec 05 23:07:30 GMT-03:00 2026::Executando DELETE do código 3
+35::FINE::agenda.CompromissoDAO::excluir::Sat Dec 05 23:07:30 GMT-03:00 2026::Exclusão concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:07:30 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:07:30 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:07:30 GMT-03:00 2026::Consulta concluída: 2 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:07:30 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:07:30 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:07:31 GMT-03:00 2026::Linha selecionada: código 2
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:07:33 GMT-03:00 2026::Clique no botão Alterar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 23:07:33 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:07:33 GMT-03:00 2026::Invocando AlterarCommand
+35::FINE::agenda.AlterarCommand::executar::Sat Dec 05 23:07:33 GMT-03:00 2026::Executando comando alterar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:07:33 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:07:33 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::alterar::Sat Dec 05 23:07:33 GMT-03:00 2026::Executando UPDATE do código 2
+35::FINE::agenda.CompromissoDAO::alterar::Sat Dec 05 23:07:33 GMT-03:00 2026::Alteração concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:07:33 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:07:33 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:07:34 GMT-03:00 2026::Consulta concluída: 2 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:07:34 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:07:34 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:07:34 GMT-03:00 2026::Linha selecionada: código 2
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:07:35 GMT-03:00 2026::Linha selecionada: código 1
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:07:36 GMT-03:00 2026::Linha selecionada: código 2
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:07:37 GMT-03:00 2026::Clique no botão Limpar
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:07:37 GMT-03:00 2026::Formulário limpo
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:07:38 GMT-03:00 2026::Linha selecionada: código 2
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:07:39 GMT-03:00 2026::Clique no botão Alterar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 23:07:39 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:07:39 GMT-03:00 2026::Invocando AlterarCommand
+35::FINE::agenda.AlterarCommand::executar::Sat Dec 05 23:07:39 GMT-03:00 2026::Executando comando alterar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:07:39 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:07:39 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::alterar::Sat Dec 05 23:07:39 GMT-03:00 2026::Executando UPDATE do código 2
+35::FINE::agenda.CompromissoDAO::alterar::Sat Dec 05 23:07:39 GMT-03:00 2026::Alteração concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:07:39 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:07:39 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:07:39 GMT-03:00 2026::Consulta concluída: 2 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:07:39 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:07:39 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:08:19 GMT-03:00 2026::Linha selecionada: código 2
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:08:20 GMT-03:00 2026::Linha selecionada: código 1
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:08:21 GMT-03:00 2026::Linha selecionada: código 2
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:08:23 GMT-03:00 2026::Clique no botão Alterar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 23:08:23 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:08:23 GMT-03:00 2026::Invocando AlterarCommand
+35::FINE::agenda.AlterarCommand::executar::Sat Dec 05 23:08:23 GMT-03:00 2026::Executando comando alterar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:08:23 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:08:23 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::alterar::Sat Dec 05 23:08:23 GMT-03:00 2026::Executando UPDATE do código 2
+35::FINE::agenda.CompromissoDAO::alterar::Sat Dec 05 23:08:23 GMT-03:00 2026::Alteração concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:08:23 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:08:23 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:08:23 GMT-03:00 2026::Consulta concluída: 2 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:08:23 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:08:23 GMT-03:00 2026::JTable atualizada
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:28 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:29 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:29 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:29 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:29 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:29 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:29 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:30 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:30 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:31 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:31 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:31 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:31 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:32 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:32 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:32 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:33 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:33 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:33 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:33 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:34 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:34 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:34 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:34 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:35 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:35 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:35 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:37 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:38 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:39 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:40 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:40 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:42 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:08:42 GMT-03:00 2026::Edição do campo Telefone
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:08:44 GMT-03:00 2026::Clique no botão Alterar
+35::WARNING::agenda.TelaAgenda::erro::Sat Dec 05 23:08:44 GMT-03:00 2026::Falha na operação: IllegalArgumentException
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:08:46 GMT-03:00 2026::Clique no botão Concluir
+35::WARNING::agenda.TelaAgenda::erro::Sat Dec 05 23:08:46 GMT-03:00 2026::Falha na operação: IllegalArgumentException
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:08:48 GMT-03:00 2026::Linha selecionada: código 2
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:08:49 GMT-03:00 2026::Clique no botão Concluir
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:08:49 GMT-03:00 2026::Invocando AlterarCommand
+35::FINE::agenda.AlterarCommand::executar::Sat Dec 05 23:08:49 GMT-03:00 2026::Executando comando alterar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:08:49 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:08:49 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::alterar::Sat Dec 05 23:08:49 GMT-03:00 2026::Executando UPDATE do código 2
+35::FINE::agenda.CompromissoDAO::alterar::Sat Dec 05 23:08:49 GMT-03:00 2026::Alteração concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:08:49 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:08:49 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:08:49 GMT-03:00 2026::Consulta concluída: 2 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:08:49 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:08:49 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:08:51 GMT-03:00 2026::Linha selecionada: código 2
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:08:52 GMT-03:00 2026::Clique no botão Excluir
+35::FINE::agenda.TelaAgenda::excluir::Sat Dec 05 23:08:53 GMT-03:00 2026::Confirmação de exclusão: sim
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:08:53 GMT-03:00 2026::Invocando ExcluirCommand
+35::FINE::agenda.ExcluirCommand::executar::Sat Dec 05 23:08:53 GMT-03:00 2026::Executando comando excluir
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:08:53 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::excluir::Sat Dec 05 23:08:53 GMT-03:00 2026::Executando DELETE do código 2
+35::FINE::agenda.CompromissoDAO::excluir::Sat Dec 05 23:08:53 GMT-03:00 2026::Exclusão concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:08:53 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:08:53 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:08:53 GMT-03:00 2026::Consulta concluída: 1 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:08:53 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:08:53 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:11:41 GMT-03:00 2026::Linha selecionada: código 1
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:11:42 GMT-03:00 2026::Clique no botão Alterar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 23:11:42 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:11:42 GMT-03:00 2026::Invocando AlterarCommand
+35::FINE::agenda.AlterarCommand::executar::Sat Dec 05 23:11:42 GMT-03:00 2026::Executando comando alterar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:11:42 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:11:42 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::alterar::Sat Dec 05 23:11:42 GMT-03:00 2026::Executando UPDATE do código 1
+35::FINE::agenda.CompromissoDAO::alterar::Sat Dec 05 23:11:42 GMT-03:00 2026::Alteração concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:11:42 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:11:42 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:11:42 GMT-03:00 2026::Consulta concluída: 1 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:11:42 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:11:42 GMT-03:00 2026::JTable atualizada
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:20 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:21 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:21 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:21 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:21 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:21 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:21 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:21 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:22 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:22 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:22 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:22 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:24 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:24 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:24 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:24 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:28 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:28 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:29 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:29 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:29 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:29 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:30 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:30 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:30 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:30 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:32 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:33 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:33 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:34 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:34 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:36 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:37 GMT-03:00 2026::Edição do campo Telefone
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:14:39 GMT-03:00 2026::Clique no botão Cadastrar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 23:14:39 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:14:39 GMT-03:00 2026::Invocando CadastrarCommand
+35::FINE::agenda.CadastrarCommand::executar::Sat Dec 05 23:14:39 GMT-03:00 2026::Executando comando cadastrar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:14:39 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:14:39 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::cadastrar::Sat Dec 05 23:14:39 GMT-03:00 2026::Executando INSERT
+35::FINE::agenda.CompromissoDAO::cadastrar::Sat Dec 05 23:14:39 GMT-03:00 2026::Cadastro concluído
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:14:39 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:14:39 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:14:39 GMT-03:00 2026::Consulta concluída: 2 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:14:39 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:14:39 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:14:40 GMT-03:00 2026::Linha selecionada: código 4
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:42 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:42 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:43 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:43 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:43 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:14:43 GMT-03:00 2026::Edição do campo Descrição
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:14:45 GMT-03:00 2026::Clique no botão Alterar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 23:14:45 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:14:45 GMT-03:00 2026::Invocando AlterarCommand
+35::FINE::agenda.AlterarCommand::executar::Sat Dec 05 23:14:45 GMT-03:00 2026::Executando comando alterar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:14:45 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:14:45 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::alterar::Sat Dec 05 23:14:45 GMT-03:00 2026::Executando UPDATE do código 4
+35::FINE::agenda.CompromissoDAO::alterar::Sat Dec 05 23:14:45 GMT-03:00 2026::Alteração concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:14:45 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:14:45 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:14:45 GMT-03:00 2026::Consulta concluída: 2 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:14:45 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:14:45 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:15:11 GMT-03:00 2026::Linha selecionada: código 4
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:15:12 GMT-03:00 2026::Clique no botão Excluir
+35::FINE::agenda.TelaAgenda::excluir::Sat Dec 05 23:15:14 GMT-03:00 2026::Confirmação de exclusão: sim
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:15:14 GMT-03:00 2026::Invocando ExcluirCommand
+35::FINE::agenda.ExcluirCommand::executar::Sat Dec 05 23:15:14 GMT-03:00 2026::Executando comando excluir
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:15:14 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::excluir::Sat Dec 05 23:15:14 GMT-03:00 2026::Executando DELETE do código 4
+35::FINE::agenda.CompromissoDAO::excluir::Sat Dec 05 23:15:14 GMT-03:00 2026::Exclusão concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:15:14 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:15:14 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:15:14 GMT-03:00 2026::Consulta concluída: 1 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:15:14 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:15:14 GMT-03:00 2026::JTable atualizada
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:50 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:50 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:51 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:51 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:51 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:51 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:52 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:52 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:52 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:52 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:54 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:54 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:54 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:55 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:55 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:55 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:55 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:55 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:58 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:58 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:58 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:59 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:15:59 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:00 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:00 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:00 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:00 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:00 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:03 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:03 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:03 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:04 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:04 GMT-03:00 2026::Edição do campo Horário
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:06 GMT-03:00 2026::Edição do campo Contato
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:06 GMT-03:00 2026::Edição do campo Telefone
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:16:10 GMT-03:00 2026::Clique no botão Cadastrar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 23:16:10 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:16:10 GMT-03:00 2026::Invocando CadastrarCommand
+35::FINE::agenda.CadastrarCommand::executar::Sat Dec 05 23:16:10 GMT-03:00 2026::Executando comando cadastrar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:16:10 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:16:10 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::cadastrar::Sat Dec 05 23:16:10 GMT-03:00 2026::Executando INSERT
+35::FINE::agenda.CompromissoDAO::cadastrar::Sat Dec 05 23:16:10 GMT-03:00 2026::Cadastro concluído
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:16:10 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:16:10 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:16:10 GMT-03:00 2026::Consulta concluída: 2 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:16:10 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:16:10 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:16:11 GMT-03:00 2026::Linha selecionada: código 5
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:15 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:15 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:16 GMT-03:00 2026::Edição do campo Descrição
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:23 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:23 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:23 GMT-03:00 2026::Edição do campo Data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:24 GMT-03:00 2026::Edição do campo Data
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:16:26 GMT-03:00 2026::Clique no botão Alterar
+35::FINER::agenda.TelaAgenda::lerFormulario::Sat Dec 05 23:16:26 GMT-03:00 2026::Formulário validado
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:16:26 GMT-03:00 2026::Invocando AlterarCommand
+35::FINE::agenda.AlterarCommand::executar::Sat Dec 05 23:16:26 GMT-03:00 2026::Executando comando alterar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:16:26 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:16:26 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::alterar::Sat Dec 05 23:16:26 GMT-03:00 2026::Executando UPDATE do código 5
+35::FINE::agenda.CompromissoDAO::alterar::Sat Dec 05 23:16:26 GMT-03:00 2026::Alteração concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:16:27 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:16:27 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:16:27 GMT-03:00 2026::Consulta concluída: 2 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:16:27 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:16:27 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:16:28 GMT-03:00 2026::Linha selecionada: código 5
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:16:30 GMT-03:00 2026::Linha selecionada: código 1
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:16:36 GMT-03:00 2026::Linha selecionada: código 5
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:16:39 GMT-03:00 2026::Clique no botão Concluir
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:16:39 GMT-03:00 2026::Invocando AlterarCommand
+35::FINE::agenda.AlterarCommand::executar::Sat Dec 05 23:16:39 GMT-03:00 2026::Executando comando alterar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:16:39 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINER::agenda.CompromissoDAO::preencher::Sat Dec 05 23:16:39 GMT-03:00 2026::Parâmetros SQL preenchidos
+35::FINEST::agenda.CompromissoDAO::alterar::Sat Dec 05 23:16:39 GMT-03:00 2026::Executando UPDATE do código 5
+35::FINE::agenda.CompromissoDAO::alterar::Sat Dec 05 23:16:39 GMT-03:00 2026::Alteração concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:16:39 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:16:39 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:16:39 GMT-03:00 2026::Consulta concluída: 2 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:16:39 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:16:39 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:16:40 GMT-03:00 2026::Linha selecionada: código 5
+35::FINE::agenda.TelaAgenda::lambda$7::Sat Dec 05 23:16:46 GMT-03:00 2026::Filtro selecionado: Pendentes
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:16:46 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:16:46 GMT-03:00 2026::Executando SELECT com filtro: Pendentes
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:16:47 GMT-03:00 2026::Consulta concluída: 1 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:16:47 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:16:47 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::lambda$7::Sat Dec 05 23:16:48 GMT-03:00 2026::Filtro selecionado: Atrasados
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:16:48 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:16:48 GMT-03:00 2026::Executando SELECT com filtro: Atrasados
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:16:48 GMT-03:00 2026::Consulta concluída: 0 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:16:48 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:16:48 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::lambda$7::Sat Dec 05 23:16:51 GMT-03:00 2026::Filtro selecionado: Concluídos
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:16:51 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:16:51 GMT-03:00 2026::Executando SELECT com filtro: Concluídos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:16:51 GMT-03:00 2026::Consulta concluída: 1 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:16:51 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:16:51 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::lambda$7::Sat Dec 05 23:16:52 GMT-03:00 2026::Filtro selecionado: Por data
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:57 GMT-03:00 2026::Edição do campo Data do filtro
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:16:57 GMT-03:00 2026::Edição do campo Data do filtro
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:16:58 GMT-03:00 2026::Clique no botão Consultar
+35::WARNING::agenda.TelaAgenda::erro::Sat Dec 05 23:16:58 GMT-03:00 2026::Falha na operação: IllegalArgumentException
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:17:00 GMT-03:00 2026::Edição do campo Data do filtro
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:17:00 GMT-03:00 2026::Edição do campo Data do filtro
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:17:00 GMT-03:00 2026::Edição do campo Data do filtro
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:17:01 GMT-03:00 2026::Edição do campo Data do filtro
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:17:01 GMT-03:00 2026::Edição do campo Data do filtro
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:17:01 GMT-03:00 2026::Edição do campo Data do filtro
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:17:01 GMT-03:00 2026::Edição do campo Data do filtro
+35::FINEST::agenda.TelaAgenda$3::registrar::Sat Dec 05 23:17:01 GMT-03:00 2026::Edição do campo Data do filtro
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:17:02 GMT-03:00 2026::Clique no botão Consultar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:17:02 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:17:02 GMT-03:00 2026::Executando SELECT com filtro: Por data
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:17:03 GMT-03:00 2026::Consulta concluída: 1 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:17:03 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:17:03 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::lambda$7::Sat Dec 05 23:17:05 GMT-03:00 2026::Filtro selecionado: Todos
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:17:05 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:17:05 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:17:05 GMT-03:00 2026::Consulta concluída: 2 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:17:05 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:17:05 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::lambda$7::Sat Dec 05 23:17:07 GMT-03:00 2026::Filtro selecionado: Por data
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:17:07 GMT-03:00 2026::Clique no botão Consultar
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:17:07 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:17:07 GMT-03:00 2026::Executando SELECT com filtro: Por data
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:17:07 GMT-03:00 2026::Consulta concluída: 1 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:17:07 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:17:07 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:17:08 GMT-03:00 2026::Linha selecionada: código 5
+35::FINE::agenda.TelaAgenda::lambda$7::Sat Dec 05 23:17:10 GMT-03:00 2026::Filtro selecionado: Todos
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:17:10 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:17:10 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:17:10 GMT-03:00 2026::Consulta concluída: 2 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:17:10 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:17:10 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:17:11 GMT-03:00 2026::Clique no botão Limpar
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:17:11 GMT-03:00 2026::Formulário limpo
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:17:31 GMT-03:00 2026::Linha selecionada: código 5
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:17:33 GMT-03:00 2026::Clique no botão Excluir
+35::FINE::agenda.TelaAgenda::excluir::Sat Dec 05 23:17:34 GMT-03:00 2026::Confirmação de exclusão: sim
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:17:34 GMT-03:00 2026::Invocando ExcluirCommand
+35::FINE::agenda.ExcluirCommand::executar::Sat Dec 05 23:17:34 GMT-03:00 2026::Executando comando excluir
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:17:34 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::excluir::Sat Dec 05 23:17:34 GMT-03:00 2026::Executando DELETE do código 5
+35::FINE::agenda.CompromissoDAO::excluir::Sat Dec 05 23:17:34 GMT-03:00 2026::Exclusão concluída
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:17:34 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:17:34 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:17:34 GMT-03:00 2026::Consulta concluída: 1 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:17:34 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:17:34 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:17:49 GMT-03:00 2026::Linha selecionada: código 1
+35::FINE::agenda.TelaAgenda::lambda$7::Sat Dec 05 23:17:55 GMT-03:00 2026::Filtro selecionado: Atrasados
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:17:55 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:17:55 GMT-03:00 2026::Executando SELECT com filtro: Atrasados
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:17:55 GMT-03:00 2026::Consulta concluída: 0 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:17:55 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:17:55 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::lambda$7::Sat Dec 05 23:17:59 GMT-03:00 2026::Filtro selecionado: Todos
+35::FINER::agenda.Banco::conectar::Sat Dec 05 23:17:59 GMT-03:00 2026::Abrindo conexão JDBC
+35::FINEST::agenda.CompromissoDAO::consultar::Sat Dec 05 23:17:59 GMT-03:00 2026::Executando SELECT com filtro: Todos
+35::FINE::agenda.CompromissoDAO::consultar::Sat Dec 05 23:17:59 GMT-03:00 2026::Consulta concluída: 1 registro(s)
+35::FINER::agenda.TelaAgenda::limpar::Sat Dec 05 23:17:59 GMT-03:00 2026::Formulário limpo
+35::FINER::agenda.TelaAgenda::atualizarTabela::Sat Dec 05 23:17:59 GMT-03:00 2026::JTable atualizada
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:18:03 GMT-03:00 2026::Clique no botão WhatsApp
+35::WARNING::agenda.TelaAgenda::erro::Sat Dec 05 23:18:03 GMT-03:00 2026::Falha na operação: IllegalArgumentException
+35::FINE::agenda.TelaAgenda::selecionar::Sat Dec 05 23:18:05 GMT-03:00 2026::Linha selecionada: código 1
+35::FINE::agenda.TelaAgenda::lambda$11::Sat Dec 05 23:18:06 GMT-03:00 2026::Clique no botão WhatsApp
+35::FINER::agenda.TelaAgenda::executar::Sat Dec 05 23:18:06 GMT-03:00 2026::Invocando WhatsAppCommand
+35::FINE::agenda.WhatsAppCommand::executar::Sat Dec 05 23:18:06 GMT-03:00 2026::Executando comando preparar lembrete WhatsApp
+35::FINER::agenda.WhatsAppCommand::montarLink::Sat Dec 05 23:18:06 GMT-03:00 2026::Texto do lembrete codificado na URL
+35::FINE::agenda.WhatsAppCommand::executar::Sat Dec 05 23:18:06 GMT-03:00 2026::Navegador solicitado; envio depende do usuário

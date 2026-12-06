@@ -1,0 +1,6 @@
+/target/
+/dados/
+/agenda.log*
+/nbactions.xml
+/nb-configuration.xml
+*.class
